@@ -1,0 +1,46 @@
+<% content_for :title, "Galeri | Ahmet Yılmaz Akrilik Tezgah" %>
+
+<div class="page-header">
+  <div class="container text-center">
+    <h1>Galeri</h1>
+    <p class="text-white-50 mt-2">Tamamlanan işlerden örnekler</p>
+  </div>
+</div>
+
+<section style="padding: 90px 0; background: #f9f7f4;">
+  <div class="container">
+    <div class="row g-3">
+      <% [
+        "akrilik-mutfak-tezgahi-9-2692022-105415-23.jpg",
+        "akrilik-mutfak-tezgahi-9-2692022-105420-25.jpg",
+        "akrilik-mutfak-tezgahi-9-2692022-105421-26.jpg",
+        "akrilik-mutfak-tezgahi-9-2872022-160917-9.jpeg",
+        "akrilik-mutfak-tezgahi-9-2872022-160923-14.jpg",
+        "akrilik-mutfak-tezgahi-9-882023-161519-858.jpg",
+        "akrilik-tezgah-ankara-10-882023-110913-761.jpg",
+        "akrilik-tezgah-ankara-10-882023-111047-787.jpg",
+        "akrilik-tezgah-ankara-10-882023-111133-790.jpg",
+        "akrilik-tezgah-ankara-10-882023-111509-800.jpg",
+        "Ankara-Akrilik-Mutfak-Tezgahı-10.jpg",
+        "Akrilik-Lavabo-Tezgahlari-1.jpg",
+        "Akrilik-Lavabo-Tezgahlari-3.jpg",
+        "Akrilik-Lavabo-Tezgahlari-7-1024x360.jpg",
+        "d23e4f77-b88a-4da9-aa43-631f9622d3df.jpg",
+        "akrilik5.webp"
+      ].each do |photo| %>
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="gallery-item">
+            <%= image_tag photo, alt: "Akrilik Tezgah" %>
+          </div>
+        </div>
+      <% end %>
+    </div>
+
+    <div class="text-center mt-5">
+      <p class="text-muted mb-3">Daha fazla örnek için WhatsApp'tan ulaşabilirsiniz.</p>
+      <a href="https://wa.me/905066693281" target="_blank" class="btn btn-whatsapp btn-lg">
+        <i class="fab fa-whatsapp me-2"></i> WhatsApp ile İletişim
+      </a>
+    </div>
+  </div>
+</section>

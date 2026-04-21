@@ -1,0 +1,295 @@
+/*
+ * This is a manifest file that'll be compiled into application.css.
+ */
+
+:root {
+  --primary: #1a1a1a;
+  --accent: #8B6914;
+  --accent-light: #c9a84c;
+  --stone: #f5f0e8;
+  --whatsapp: #25D366;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  color: #333;
+}
+
+/* ── Navbar ── */
+.brand-name {
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #fff;
+}
+
+.brand-subtitle {
+  font-size: 0.62rem;
+  letter-spacing: 1.5px;
+  color: var(--accent-light);
+  font-weight: 400;
+  line-height: 1;
+}
+
+/* ── WhatsApp Button ── */
+.btn-whatsapp {
+  background-color: var(--whatsapp);
+  color: #fff !important;
+  border: none;
+  border-radius: 25px;
+  padding: 8px 20px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-decoration: none;
+  transition: all 0.3s;
+  display: inline-flex;
+  align-items: center;
+}
+
+.btn-whatsapp:hover {
+  background-color: #1da851;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+}
+
+/* ── Floating WhatsApp ── */
+.whatsapp-float {
+  position: fixed;
+  bottom: 28px;
+  right: 28px;
+  width: 62px;
+  height: 62px;
+  background: var(--whatsapp);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.9rem;
+  color: #fff;
+  text-decoration: none;
+  box-shadow: 0 5px 20px rgba(37, 211, 102, 0.5);
+  z-index: 1000;
+  transition: transform 0.3s;
+  animation: wa-pulse 2.5s infinite;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.1);
+  color: #fff;
+}
+
+@keyframes wa-pulse {
+  0%   { box-shadow: 0 0 0 0   rgba(37,211,102,0.5); }
+  70%  { box-shadow: 0 0 0 18px rgba(37,211,102,0);   }
+  100% { box-shadow: 0 0 0 0   rgba(37,211,102,0);   }
+}
+
+/* ── Hero ── */
+.hero-section {
+  background: linear-gradient(135deg, #111 0%, #2a2a2a 60%, #111 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-section .hero-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: 60% center;
+  opacity: 0.25;
+}
+
+@media (max-width: 768px) {
+  .hero-section .hero-bg {
+    background-size: auto 45%;
+    background-position: 60% 10%;
+    background-repeat: no-repeat;
+  }
+}
+
+.hero-content { position: relative; z-index: 1; }
+
+.hero-badge {
+  display: inline-block;
+  background: var(--accent);
+  color: #fff;
+  font-size: 0.72rem;
+  letter-spacing: 3px;
+  padding: 6px 18px;
+  border-radius: 20px;
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+}
+
+.hero-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.4rem, 6vw, 4.2rem);
+  color: #fff;
+  line-height: 1.2;
+}
+
+.hero-title span { color: var(--accent-light); }
+
+.hero-description {
+  color: rgba(255,255,255,0.78);
+  font-size: 1.05rem;
+  line-height: 1.85;
+  max-width: 540px;
+}
+
+.stat-number {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--accent-light);
+  line-height: 1;
+}
+
+.stat-label {
+  font-size: 0.72rem;
+  color: rgba(255,255,255,0.55);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-top: 4px;
+}
+
+/* ── Section Titles ── */
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.1rem;
+  color: var(--primary);
+}
+
+.section-divider {
+  width: 50px;
+  height: 3px;
+  background: var(--accent);
+  margin: 0.6rem auto 2rem;
+}
+
+.section-divider.left { margin-left: 0; }
+
+/* ── Service Card ── */
+.service-card {
+  border: none;
+  border-radius: 14px;
+  padding: 2rem;
+  background: #fff;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.07);
+  transition: all 0.3s;
+  height: 100%;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 40px rgba(0,0,0,0.12);
+}
+
+.service-icon {
+  width: 58px;
+  height: 58px;
+  background: var(--stone);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.2rem;
+  font-size: 1.4rem;
+  color: var(--accent);
+}
+
+/* ── Gallery ── */
+.gallery-item {
+  overflow: hidden;
+  border-radius: 12px;
+  background: #e8e0d4;
+  aspect-ratio: 4 / 3;
+  position: relative;
+  cursor: pointer;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+  display: block;
+}
+
+.gallery-item:hover img { transform: scale(1.06); }
+
+.gallery-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #e8e0d4, #d4c9b8);
+  color: #999;
+  font-size: 0.82rem;
+}
+
+/* ── Brand Card ── */
+.brand-card {
+  background: var(--stone);
+  border-radius: 14px;
+  padding: 2.2rem 1.5rem;
+  text-align: center;
+  transition: all 0.3s;
+}
+
+.brand-card:hover {
+  background: var(--primary);
+  color: #fff;
+}
+
+.brand-card:hover .text-muted { color: rgba(255,255,255,0.6) !important; }
+
+.brand-name-text {
+  font-size: 1.45rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* ── CTA ── */
+.cta-section {
+  background: linear-gradient(135deg, #1a1a1a, #333);
+  color: #fff;
+}
+
+/* ── Page Header ── */
+.page-header {
+  background: linear-gradient(135deg, #1a1a1a, #333);
+  padding: 90px 0 60px;
+  color: #fff;
+}
+
+.page-header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.6rem;
+}
+
+/* ── Footer ── */
+.footer-dark { background: #111; }
+
+.footer-dark .text-muted {
+  color: #aaa !important;
+}
+
+.footer-dark a.text-muted {
+  color: #aaa !important;
+}
+
+.footer-dark a.text-muted:hover {
+  color: #fff !important;
+}
+
+.footer-brand {
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #fff;
+}
