@@ -3,7 +3,17 @@
   <head>
     <title><%= content_for?(:title) ? yield(:title) : "Ahmet Yılmaz | Akrilik Tezgah Ustası" %></title>
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <meta name="description" content="10 yıllık tecrübeyle Corian, Staron, LG Hi-Macs akrilik tezgah imalatı, montajı ve tamiri. Ahmet Yılmaz - Profesyonel Akrilik Tezgah Ustası.">
+    <meta name="description" content="<%= content_for?(:description) ? yield(:description) : "Ahmet Yılmaz — 10 yıllık tecrübeyle Corian, Staron, LG Hi-Macs akrilik tezgah imalatı, montajı ve tamiri. Ankara ve çevresi." %>">
+    <meta name="keywords" content="<%= content_for?(:keywords) ? yield(:keywords) : "akrilik tezgah, corian tezgah, staron tezgah, mutfak tezgahı, banyo tezgahı, akrilik tezgah ustası, ankara akrilik tezgah" %>">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://arkilikustasi.com<%= request.path %>">
+
+    <%# Open Graph %>
+    <meta property="og:title" content="<%= content_for?(:title) ? yield(:title) : "Ahmet Yılmaz | Akrilik Tezgah Ustası" %>">
+    <meta property="og:description" content="<%= content_for?(:description) ? yield(:description) : "Corian, Staron, LG Hi-Macs akrilik tezgah imalatı ve montajı. 10 yıllık tecrübe." %>">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="tr_TR">
+
     <%= csrf_meta_tags %>
     <%= csp_meta_tag %>
 
